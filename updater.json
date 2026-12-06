@@ -1,12 +1,12 @@
 {
-  "version": "0.25.0",
-  "notes": "Diesmal dreht sich fast alles um die Rechnung: Du siehst sie, bevor sie rausgeht, und eine abgeschlossene Rechnung bleibt, wie sie ist.\n\nNeu\nRechnung entwerfen, prüfen, abschließen:\n- Unter Abrechnung wird aus deinen Terminen ein Entwurf, und daneben siehst du gleich die echte Rechnung, so wie das Studio sie bekommt. Datum, Kursart, Dauer und Preis änderst du je Termin, eine Prüfliste sagt dir, ob etwas fehlt. Erst „Rechnung abschließen“ vergibt die Nummer und legt das PDF ab; eine vorhandene Datei wird dabei nie überschrieben.\nKorrigieren statt überschreiben:\n- Steckt in einer abgeschlossenen Rechnung ein Fehler, klickst du auf „Korrigieren“ und bekommst einen neuen Entwurf mit denselben Terminen. Beim Abschließen wird die alte Rechnung storniert, ihr PDF bleibt liegen, und auf der neuen steht, welche sie ersetzt.\nPreisliste je Studio:\n- Jedes Studio hat seine eigene Preisliste je Kursart, und jeder Termin ist eine Pauschale. Einen Sonderfall änderst du direkt in der Zeile des Termins.\nVersendet, überfällig, bezahlt:\n- Nach dem Verschicken markierst du die Rechnung als versendet. Ist das Zahlungsziel vorbei, zeigt die Liste sie als überfällig, bis du sie als bezahlt markierst.\n\nVerbessert\nEin ruhigeres Rechnungslayout:\n- Mehr Luft, weniger Linien, die Bankverbindung in einem feinen Kasten. Der Rechnungsbetrag ist gut lesbar, und im Satz „Bitte überweisen Sie …“ ist der Betrag hervorgehoben. Die Linie direkt unter dem Datum ist weg.\nZahlungsziel je Studio:\n- 14 Tage sind vorgegeben, du kannst sie je Studio einstellen und im Entwurf für eine einzelne Rechnung ändern. Das Zahlungsziel steht auch in der E-Rechnung.\nMakrofarben wie am iPhone:\n- Kohlenhydrate sind gold, Eiweiß blau und Fett violett, und überall steht die Reihenfolge KH · E · F. Rechner und Handy sehen damit endlich gleich aus.\nLöschen, ohne dass etwas verloren geht:\n- Löschst du eine Zutat, ein Rezept oder eine Mahlzeit, bleibt das schon Gegessene im Tagebuch. Die Einträge einer gelöschten Mahlzeit wandern zur nächsten Mahlzeit.\nUnd noch ein paar Kleinigkeiten:\n- Alte Entwürfe: Rechnungsentwürfe aus der Zeit vor dem Umbau stehen als „Entwurf (alte Fassung)“ in der Liste. Du kannst sie löschen oder neu abschließen.\n- Einkaufsliste: Abhaken bucht den Vorrat in einem Rutsch, und eine gelöschte Liste gibt ihn zurück. „Liste leeren“ gibt es nicht mehr.\n- Rechnen: Mengen, Vorrat, Tagessummen und Analyse kommen am Rechner genau so heraus wie am Handy.\n- Barcode: Produkte, die ihre Nährwerte nur pro Portion oder in Kilojoule angeben, werden trotzdem richtig übernommen.\n- Plan: Im Tag zeigt eine Flamme deine Serie, und beim Eintragen bekommst du verständliche Sätze statt Fehlermeldungen.\n- Mahlzeiten: Beim Umsortieren landen nie zwei Mahlzeiten auf demselben Platz.\n- Anmeldung: Ohne Internet bleibst du angemeldet. Lässt sich die Anmeldung nicht verlängern, kommst du direkt zum Login.\n\nGefixt\n- Rechnung: Ein 20-Minuten-Kurs steht als 20 Minuten auf der Rechnung und wird nicht auf eine volle Stunde gerundet.\n- Datum: Kurz nach Mitternacht zeigen Plan und Einkaufsliste schon den neuen Tag.",
-  "pub_date": "2026-12-06T10:08:59.359Z",
+  "version": "0.25.1",
+  "notes": "Eine kleine Nachbesserung an der Rechnung, damit das Wichtige sofort ins Auge fällt.\n\nVerbessert\nRechnung aufgeräumt:\n- Oben rechts stehen jetzt nur noch Rechnungsnummer, Rechnungsdatum und Leistungszeitraum. Die Zeile „Zahlbar bis“ ist weg, sie ist auf einer Rechnung nicht vorgeschrieben. Und der Betrag im Satz „Bitte überweisen Sie den Betrag in Höhe von …“ steht jetzt richtig fett da, nicht mehr nur etwas kräftiger.",
+  "pub_date": "2026-12-06T22:22:31.123Z",
   "platforms": {
     "windows-x86_64": {
-      "version": "0.25.0",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUejlLWTVPODNwZWpjVzdSN3AvWXZHUTRQbnNXM2JZNHJ3QlU4Y2x3Nm45eXVhYjhPMDM4VXFBNHRjOFRQbE9HbjRnQ2xxREFWQ1dwU0pIZzNKSlRlUWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUxNzM5CWZpbGU6U2FWYUJvXzAuMjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNS4wCldVbzBveWxidW9EeTRZb0hPcVNqMFBjVXhRNHFvQVMyNll4VVd4TSt0WS8zM1c2RVhHR1JDbXN4aXhGamNHcFBBV1RUMWd4ODRWTDRUTGJGeS9jc0FnPT0K",
-      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.25.0/SaVaBo_0.25.0_x64-setup.exe"
+      "version": "0.25.1",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUenlSanZxSE5aZVVtVVpqMU1hc3RNK3pCODdSZlZ2YVJKNkEvNGZHRjBYc2ZUSDVzZDFIWHhCaksydzZMdEVmcE9KWk41UTNWb2ZmWjAxTFQwZGgvdVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk1NzUwCWZpbGU6U2FWYUJvXzAuMjUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNS4xCmc4amdPVk1pZjIxUDkzN2UvRWdjN2Q0MmlxVktuZTlYdmt3TnVFRmsyUHdpK283ZFFZQ2JCcXkvOGNaRkNNWkl6UkNPZnBrSnFjR09sNjdSVWVkeER3PT0K",
+      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.25.1/SaVaBo_0.25.1_x64-setup.exe"
     },
     "android-native": {
       "version": "0.11.0",
@@ -27,14 +27,14 @@
       "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.19.4/SaVaBo-v0.19.4.apk"
     },
     "windows-x86_64-nsis": {
-      "version": "0.25.0",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUejlLWTVPODNwZWpjVzdSN3AvWXZHUTRQbnNXM2JZNHJ3QlU4Y2x3Nm45eXVhYjhPMDM4VXFBNHRjOFRQbE9HbjRnQ2xxREFWQ1dwU0pIZzNKSlRlUWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUxNzM5CWZpbGU6U2FWYUJvXzAuMjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNS4wCldVbzBveWxidW9EeTRZb0hPcVNqMFBjVXhRNHFvQVMyNll4VVd4TSt0WS8zM1c2RVhHR1JDbXN4aXhGamNHcFBBV1RUMWd4ODRWTDRUTGJGeS9jc0FnPT0K",
-      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.25.0/SaVaBo_0.25.0_x64-setup.exe"
+      "version": "0.25.1",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUenlSanZxSE5aZVVtVVpqMU1hc3RNK3pCODdSZlZ2YVJKNkEvNGZHRjBYc2ZUSDVzZDFIWHhCaksydzZMdEVmcE9KWk41UTNWb2ZmWjAxTFQwZGgvdVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk1NzUwCWZpbGU6U2FWYUJvXzAuMjUuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNS4xCmc4amdPVk1pZjIxUDkzN2UvRWdjN2Q0MmlxVktuZTlYdmt3TnVFRmsyUHdpK283ZFFZQ2JCcXkvOGNaRkNNWkl6UkNPZnBrSnFjR09sNjdSVWVkeER3PT0K",
+      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.25.1/SaVaBo_0.25.1_x64-setup.exe"
     },
     "linux-x86_64-rpm": {
-      "version": "0.25.0",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUenpnUHFQV1R0WndNbVFIS09oNTVzQXBkcFVmS21XZjdQL1B3U3BaTzJlWElRMGYvaFliY0xyL1AvbjhGTzhwdjcxZmVYWnd6VFllekJ1alM0S0tTYVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUxNjU4CWZpbGU6dHJhY3EtMC4yNS4wLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMjUuMAp5bkk2TFI3U2N2bWNmVWF2VjFwSktKaWFxbW1nTkVGaXJrVUlBWFNhKzVITzlmeTFnWEZxRzNIYVFFcUYzWlBtdTJYK3RieG0wZUxDWEtVOW1ocGlCQT09Cg==",
-      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.25.0/tracq-0.25.0-1.x86_64.rpm"
+      "version": "0.25.1",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUenk0bW1iL29GRzVMU1lCalBuMVVDeCtMNjl2Q3RxZEdudWdEdkQ4dWw2alU1VGRpelVzcmJ2cHovMXYwQnIvUER5Q29nRmJlcVNHUFF4cDBQZVRnN3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk1NTk5CWZpbGU6dHJhY3EtMC4yNS4xLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMjUuMQpuZXVBZXhBZkNJcTA4K2lRVGF1RjNsTzJXYXh5NGtpNjlUbXlDZnlUcWlxajE4aHpJbkhNVDlkUHlNbkpla09FTytkSnlaS2JIazI1VEdGRzZmTXBDQT09Cg==",
+      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.25.1/tracq-0.25.1-1.x86_64.rpm"
     }
   }
 }
