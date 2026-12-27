@@ -1,12 +1,12 @@
 {
-  "version": "0.26.1",
-  "notes": "Ein kleines Update: In Yazio steht überall dasselbe Wort, und Rechnungen finden ihren Ordner von selbst.\n\nVerbessert\nAus Zutaten werden Lebensmittel:\n- Der Reiter, die Suche und alle Hinweise sagen jetzt „Lebensmittel“. „Zutaten“ gibt es nur noch im Rezept. Der Schalter „Wird in Stück gegessen“ ist weg, dafür gibt es die Portionen Stück und Scheibe.\nUnd noch ein paar Kleinigkeiten:\n- Eintragen: Was du gewählt hast, steht unten jetzt unter „Auswahl“, mit Anzahl und Summe.\n- Tagebuch: Der erste Reiter heißt jetzt „Tagebuch“, und die Woche oben zeigt für jeden Tag einen Ring.\n- Nährwerte: Kohlenhydrate, Eiweiß und Fett stehen überall in derselben Reihenfolge und haben überall dieselbe Farbe.\n- Fehler melden: Das Fenster öffnet sich jetzt sofort.\n\nGefixt\nRechnungen ohne Ordner:\n- Gab es den Ablageordner noch nicht, zum Beispiel nach einer frischen Installation, ließ sich keine Rechnung erstellen. Jetzt wird der Ordner von selbst angelegt.",
-  "pub_date": "2026-12-23T13:21:35.165Z",
+  "version": "0.26.2",
+  "notes": "- Das neue SaVaBo-Zeichen",
+  "pub_date": "2026-12-27T12:15:30.599Z",
   "platforms": {
     "windows-x86_64": {
-      "version": "0.26.1",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUenlJaXA0MDg0cTFjaXVRNk5jR3k0U0FVZnlaNnpKVjh3eFIxejdETElmNVBjVTdONG5kTW1DMndRdm9TOFE4SVpEWEE0QkVTNkJYQ2tyUXhTTFNCNXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDMyMDk1CWZpbGU6U2FWYUJvXzAuMjYuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4xCmJUdG1DN3NObzFNT0VQZkV0VTdJOUEzQllKWVhQTmtaN3Awakh4NTJXK0dTR0FzdlpUQXVyaFNRVFZMU21rOWxoVmorb21pQ3A3bzhmZysxQlBVWUNnPT0K",
-      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.1/SaVaBo_0.26.1_x64-setup.exe"
+      "version": "0.26.2",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUeng0U1VLWEJvWXVueE92T1lhdWZRR3hDbHRabkpIS3dmZDE3UithM1JIR3B4STlLWVE5MUlBNTZ2MGlvbHprL2VXYStZbVY1ZElqbnNrZUY4TWJwOEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzczNzE5CWZpbGU6U2FWYUJvXzAuMjYuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4yCjNLVjNCTDRPRTU0MGlpSVdWVHRnOGdwUis2VXl1ci9NQllwSGpOaEV2czAzQWlBSVV0bW56YlBhNnorUXlLeXhYK3hOLzR2SWhFR09ib3BOQmcxZEF3PT0K",
+      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.2/SaVaBo_0.26.2_x64-setup.exe"
     },
     "android-native": {
       "version": "0.11.0",
@@ -27,14 +27,14 @@
       "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.19.4/SaVaBo-v0.19.4.apk"
     },
     "windows-x86_64-nsis": {
-      "version": "0.26.1",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUenlJaXA0MDg0cTFjaXVRNk5jR3k0U0FVZnlaNnpKVjh3eFIxejdETElmNVBjVTdONG5kTW1DMndRdm9TOFE4SVpEWEE0QkVTNkJYQ2tyUXhTTFNCNXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDMyMDk1CWZpbGU6U2FWYUJvXzAuMjYuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4xCmJUdG1DN3NObzFNT0VQZkV0VTdJOUEzQllKWVhQTmtaN3Awakh4NTJXK0dTR0FzdlpUQXVyaFNRVFZMU21rOWxoVmorb21pQ3A3bzhmZysxQlBVWUNnPT0K",
-      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.1/SaVaBo_0.26.1_x64-setup.exe"
+      "version": "0.26.2",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUeng0U1VLWEJvWXVueE92T1lhdWZRR3hDbHRabkpIS3dmZDE3UithM1JIR3B4STlLWVE5MUlBNTZ2MGlvbHprL2VXYStZbVY1ZElqbnNrZUY4TWJwOEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzczNzE5CWZpbGU6U2FWYUJvXzAuMjYuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4yCjNLVjNCTDRPRTU0MGlpSVdWVHRnOGdwUis2VXl1ci9NQllwSGpOaEV2czAzQWlBSVV0bW56YlBhNnorUXlLeXhYK3hOLzR2SWhFR09ib3BOQmcxZEF3PT0K",
+      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.2/SaVaBo_0.26.2_x64-setup.exe"
     },
     "linux-x86_64-rpm": {
-      "version": "0.26.1",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUejFScHNUMjd4OU9VMUFKVEVGOTJJU2ZrcGRTWUpVdG5TTmlCU0taNzMxb1lwaGw0YVlKZDdMT2c4YlpHcUZsVEVlb0FSRFdJNG9NWkhpdTdzQUVGcUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDMxOTg2CWZpbGU6dHJhY3EtMC4yNi4xLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMjYuMQp5SVZBam83L2ZWYkwzZWQ5SzR2QnU3YWhZcGxQWitsaUV4WVIrTkU4TjJGQm1iRnRJbWNjdnluRTllbktMVmhvaVdFZzN4VjZaa2pncXBDOTB5alNBUT09Cg==",
-      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.1/tracq-0.26.1-1.x86_64.rpm"
+      "version": "0.26.2",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUei9telJwbmFySFVLeFVPSlJHQUk3SXZuajhQN3c5ZkdaYjZsb2VrQ2ZROU1IZW0yVkdINGhhOFJ5V2krNXRoQWs0MWJYSEdLS0tNSTYvbW1sK01GaWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzczNjA3CWZpbGU6UHJpc20tMC4yNi4yLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMjYuMgpJNEdCYWRUN0p3Uy9LaTVzU2JtTjBibU5FTGtwSmNCQ1FqSXNwYU4zdmdvM0daWFhIdFlCenphdjlpdTYrS3R1ZFBIaTFNV3VrbmdGelV5NStvU2VBZz09Cg==",
+      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.2/Prism-0.26.2-1.x86_64.rpm"
     }
   }
 }
