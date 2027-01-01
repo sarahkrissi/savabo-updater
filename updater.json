@@ -1,12 +1,12 @@
 {
-  "version": "0.26.2",
-  "notes": "- Das neue SaVaBo-Zeichen",
-  "pub_date": "2026-12-27T12:15:30.599Z",
+  "version": "0.26.3",
+  "notes": "Version 0.26.3",
+  "pub_date": "2027-01-01T14:46:10.906Z",
   "platforms": {
     "windows-x86_64": {
-      "version": "0.26.2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUeng0U1VLWEJvWXVueE92T1lhdWZRR3hDbHRabkpIS3dmZDE3UithM1JIR3B4STlLWVE5MUlBNTZ2MGlvbHprL2VXYStZbVY1ZElqbnNrZUY4TWJwOEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzczNzE5CWZpbGU6U2FWYUJvXzAuMjYuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4yCjNLVjNCTDRPRTU0MGlpSVdWVHRnOGdwUis2VXl1ci9NQllwSGpOaEV2czAzQWlBSVV0bW56YlBhNnorUXlLeXhYK3hOLzR2SWhFR09ib3BOQmcxZEF3PT0K",
-      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.2/SaVaBo_0.26.2_x64-setup.exe"
+      "version": "0.26.3",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUejlOMVpXNVB4Z0YreGJpdTd3OGdTMzVBWkErMGZYZEkxVnV5RUZLWjg1MGszNEh2VUhFRFRrZE5oS1hUaVd5V2JUUUZnYVJRVm9iQXRsZER1VlVOSWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE0NzcwCWZpbGU6U2FWYUJvXzAuMjYuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4zCmwxS3g3SEl1UmI3WmxyQ0luamtyckJIR053YytQWG5mOTBEREM5d1pOMnVzYjJMdjRLd283eGpUeng5Q1ZSRmZsUldIREdTcFBwWGsxb2xoM1JldUN3PT0K",
+      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.3/SaVaBo_0.26.3_x64-setup.exe"
     },
     "android-native": {
       "version": "0.11.0",
@@ -27,14 +27,14 @@
       "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.19.4/SaVaBo-v0.19.4.apk"
     },
     "windows-x86_64-nsis": {
-      "version": "0.26.2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUeng0U1VLWEJvWXVueE92T1lhdWZRR3hDbHRabkpIS3dmZDE3UithM1JIR3B4STlLWVE5MUlBNTZ2MGlvbHprL2VXYStZbVY1ZElqbnNrZUY4TWJwOEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzczNzE5CWZpbGU6U2FWYUJvXzAuMjYuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4yCjNLVjNCTDRPRTU0MGlpSVdWVHRnOGdwUis2VXl1ci9NQllwSGpOaEV2czAzQWlBSVV0bW56YlBhNnorUXlLeXhYK3hOLzR2SWhFR09ib3BOQmcxZEF3PT0K",
-      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.2/SaVaBo_0.26.2_x64-setup.exe"
+      "version": "0.26.3",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUejlOMVpXNVB4Z0YreGJpdTd3OGdTMzVBWkErMGZYZEkxVnV5RUZLWjg1MGszNEh2VUhFRFRrZE5oS1hUaVd5V2JUUUZnYVJRVm9iQXRsZER1VlVOSWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE0NzcwCWZpbGU6U2FWYUJvXzAuMjYuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yNi4zCmwxS3g3SEl1UmI3WmxyQ0luamtyckJIR053YytQWG5mOTBEREM5d1pOMnVzYjJMdjRLd283eGpUeng5Q1ZSRmZsUldIREdTcFBwWGsxb2xoM1JldUN3PT0K",
+      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.3/SaVaBo_0.26.3_x64-setup.exe"
     },
     "linux-x86_64-rpm": {
-      "version": "0.26.2",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUei9telJwbmFySFVLeFVPSlJHQUk3SXZuajhQN3c5ZkdaYjZsb2VrQ2ZROU1IZW0yVkdINGhhOFJ5V2krNXRoQWs0MWJYSEdLS0tNSTYvbW1sK01GaWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzczNjA3CWZpbGU6UHJpc20tMC4yNi4yLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMjYuMgpJNEdCYWRUN0p3Uy9LaTVzU2JtTjBibU5FTGtwSmNCQ1FqSXNwYU4zdmdvM0daWFhIdFlCenphdjlpdTYrS3R1ZFBIaTFNV3VrbmdGelV5NStvU2VBZz09Cg==",
-      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.2/Prism-0.26.2-1.x86_64.rpm"
+      "version": "0.26.3",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb0ZNQWYzaUFUejNZVENlcmYxTVFjYlVZNGFWdXFJNUovalUvOWlJMnJIMWlyZllMZUVtbnJnVEZkeFZJQWZvK1ZlMFQvWWd4aFErM3hHdGUzOHJScUZJNWovMmYwaWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE0NjY0CWZpbGU6UHJpc20tMC4yNi4zLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMjYuMwpXdFk3SlhvV0ZNNkhWbVdmMjRweG1BWEcranNQVnBtZTVPa0MydGRibjd6eDg0R1Z2WENiQ1JqYXFIc2U1aHh1UkVYQnhhREJJVE9WSmdxY0ZJUXBEdz09Cg==",
+      "url": "https://github.com/sarahkrissi/savabo-updater/releases/download/v0.26.3/Prism-0.26.3-1.x86_64.rpm"
     }
   }
 }
